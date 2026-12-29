@@ -1,0 +1,4 @@
+interface:
+  display_name: "旧 DV 回忆录 · MUSE"
+  short_description: "沿用江边旧 DV 拍法，换故事和人物，默认从第一帧播放《下雨天》"
+  default_prompt: "用 $muse-dv-memoir 写一条 27 秒旧 DV 真人短片。用随包江边录像参考摄影，默认配《下雨天》，列出要上传的文件，给我完整 MUSE 提示词和角色、镜头参考。"

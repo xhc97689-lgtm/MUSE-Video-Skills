@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>旧 DV 回忆录 · 江边与公交站 / MUSE</title>
+<style>
+:root{--ink:#192d30;--metal:#5e7171;--paper:#f5f2eb;--accent:#a4442f;--pale:#ffd4b5;--line:#c9ceca;--sans:"Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);font:15px/1.7 var(--sans);color:var(--ink)}
+a{color:inherit;text-underline-offset:4px}button,input,textarea{font:inherit;color:inherit}input{accent-color:var(--accent)}
+button{cursor:pointer;border:0}button:hover,a:hover{filter:brightness(1.16);text-decoration:underline}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #e5a24f;outline-offset:3px}
+nav,main,footer{width:min(1280px,92%);margin:auto}
+nav,.row,.bar{display:flex;align-items:center;justify-content:space-between;gap:16px}
+nav{height:74px;border-bottom:1px solid var(--line);font-size:14px}
+.brand{font-weight:700;letter-spacing:1px;display:flex;align-items:center;gap:12px}
+i.logo{display:inline-block;width:34px;height:22px;border:2px solid var(--ink);border-radius:4px;position:relative}
+.logo:before,.logo:after{content:"";position:absolute;width:8px;height:8px;border-radius:50%;top:5px;background:var(--accent)}
+.logo:before{left:4px}.logo:after{right:4px}
+.mono,small{font-family:Consolas,"Courier New",var(--sans);font-size:12px;letter-spacing:1.1px}
+.intro{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;padding:32px 0 24px}
+h1,h2,h3,p,figure{margin:0}h1,h2{font-family:"Songti SC",SimSun,serif;letter-spacing:.02em;line-height:1.2}
+h1{font-size:clamp(36px,4.1vw,62px);font-weight:bold}h2{font-size:30px}.tag{color:var(--accent);font-weight:bold;margin-bottom:8px}
+.copyline{margin-bottom:4px;color:var(--metal);text-align:right}
+.hero{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(352px,1fr);border-radius:14px;overflow:hidden;background:var(--ink)}
+.player{display:flex;flex-direction:column;justify-content:center;color:#f8f5ed;min-width:0}
+.bar{padding:16px 23px;color:var(--pale);font-size:13px}
+.bar b{font-weight:normal;letter-spacing:1px}
+video{display:block;width:100%;aspect-ratio:16/9;background:#162325}
+.player p{padding:15px 23px 21px;font-size:14px;color:#d3dfdb}
+.control{padding:24px 25px;background:#fffefa;display:flex;flex-direction:column;justify-content:center;border:1px solid #d8dad4;border-radius:0 14px 14px 0}
+.control h3{font-size:20px;margin-bottom:12px}.segment{display:flex;gap:3px;padding:4px;background:#eeeee8;border-radius:8px}
+.segment button{flex:1;white-space:nowrap;font-weight:600;border-radius:6px;padding:7px 3px;background:transparent;font-size:14px}
+.segment button[aria-pressed=true]{color:white;background:var(--ink)}
+.sound{margin:13px 0 11px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}.sound label{cursor:pointer;display:inline-flex;align-items:center;font-size:14px;gap:6px}.sound input{margin:0;width:17px;height:17px}#offset{width:90px;height:30px;padding:2px 5px;border:1px solid var(--line);border-radius:4px}
+#soundopt{font-size:13px;color:var(--metal);margin-left:auto}
+#upload{border-top:1px solid var(--line);padding:12px 0 3px;list-style:none;margin:0}
+#upload li{display:flex;align-items:baseline;gap:10px;line-height:1.8;font-size:14px}
+#upload span{color:var(--accent);font:600 13px Consolas,monospace;min-width:68px}
+.note{font-size:13px;color:var(--metal)}#explain{min-height:60px;margin-top:7px}
+.actions{display:flex;gap:8px;margin-top:16px}.actions button{padding:12px;border-radius:7px;font-weight:700;font-size:14px}
+.primary{flex:1;background:var(--accent);color:white}.minor{background:#eeeee8}
+#feedback{font-size:13px;min-height:22px;margin-top:6px;color:#336351}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+details summary{cursor:pointer;font-weight:600}textarea{margin-top:12px;width:100%;resize:vertical;height:440px;font-size:15px;line-height:1.85;padding:20px;display:block;background:#fffefa;border:1px solid var(--line);border-radius:8px}
+.section{margin:40px 0 18px;align-items:end}.section p{color:var(--metal);max-width:610px;font-size:14px}
+.grid{display:grid;gap:20px}.characters{grid-template-columns:repeat(2,1fr)}.frames{grid-template-columns:repeat(3,1fr)}
+figure img{width:100%;aspect-ratio:16/9;display:block;border-radius:9px}figcaption{padding:12px 0 8px;line-height:1.6}figcaption strong{font-size:16px}figcaption p{font-size:14px;margin:5px 0;color:var(--metal)}figcaption a{color:var(--accent);font-size:13px;white-space:nowrap}
+footer{margin-top:32px;padding:19px 0 34px;border-top:1px solid var(--line);color:var(--metal);font-size:13px}
+@media(max-width:950px){.hero{grid-template-columns:1fr}.control{border-radius:0 0 14px 14px}.section,.intro{align-items:start;flex-direction:column;gap:10px}.copyline{text-align:left}.frames{grid-template-columns:repeat(2,1fr)}#explain{min-height:auto}}
+@media(max-width:620px){nav{height:58px}.brand{font-size:13px}nav .mono{font-size:10px;letter-spacing:0}.frames,.characters{grid-template-columns:1fr}.intro{padding:21px 0 18px}.control{padding:17px 15px}.bar{padding:12px 15px}.player p{padding:11px 15px 16px;font-size:13px}.section{margin-top:27px}h2{font-size:26px}.grid{gap:12px}.actions button{font-size:13px;padding:11px 9px}.segment button{font-size:13px}}
+[hidden]{display:none!important}h4{margin:14px 0 6px;font-size:14px}
+.control{padding:21px 24px}.control h3{margin:0 0 9px}.story{margin-bottom:7px}
+.control select{font:inherit;color:var(--ink);border:1px solid #caced0;background:#fffefa;border-radius:5px;padding:4px}
+.sound{font-size:14px;margin:12px 0 4px;gap:9px}
+#listen{background:none;padding:4px;color:var(--accent);margin-left:auto;font-size:13px;font-weight:600}
+#listen[aria-pressed=true]{text-decoration:underline}#cue{min-height:22px}
+#upload{padding:8px 0 0}#explain{min-height:0;margin:6px 0}
+#upload a{color:var(--accent)}.actions{margin-top:8px}.actions button:disabled{opacity:.4;cursor:default}
+#feedback{min-height:0;margin-top:0}#feedback:not(:empty){margin-top:6px}
+@media(max-width:620px){.control{padding:16px}#soundopt{margin-left:0}#offset{width:70px}.story button{font-size:13px}.bar small{letter-spacing:0}}
+</style>
+</head>
+<body>
+<nav><div class="brand"><i class="logo"></i>旧 DV 回忆录</div><div class="mono">MUSE &nbsp; / &nbsp; 02 &nbsp; 故事集</div></nav>
+<main>
+<section class="intro">
+<div><div id="meta" class="tag mono">27 SEC　·　16:9　·　24 FPS</div><h1>“我拍船呢。”</h1></div>
+<p class="copyline">她就往右挪了一步，刚好把船挡住。<br>后来镜头再也没去找船。</p>
+</section>
+<div class="hero">
+<div class="player">
+<div class="bar"><b>固定摄影参考　/　江边原片 · 无声</b><small>00:00 — 00:21</small></div>
+<video controls playsinline muted preload="metadata" poster="character-walk.png" src="handheld-21s.mp4" aria-label="江边手持拍摄示例，无声，21 秒"></video>
+<p>两套故事共用这段摄影参考。看她转身时仍然偏暗的脸、走路时拍低的一瞬，还有镜头停下后才慢慢回来的焦点。</p>
+</div>
+<div class="control">
+<h3>选一段故事</h3>
+<div class="segment story" role="group" aria-label="故事">
+<button data-story="river" aria-pressed="true">江边挡船 · 27 秒</button>
+<button data-story="bus" aria-pressed="false">雨后等车 · 18 秒</button></div>
+<div id="casting" class="segment" role="group" aria-label="江边人物与动作">
+<button data-mode="video" aria-pressed="true">沿用原片</button>
+<button data-mode="pose" aria-pressed="false">加动作图</button>
+<button data-mode="person" aria-pressed="false">换主角</button></div>
+<div class="sound"><label for="music">配乐</label><select id="music" aria-label="配乐方式">
+<option value="default">《下雨天》· 随包</option>
+<option value="file">用自己的音乐</option>
+<option value="off">仅现场声</option></select>
+<span id="soundopt" hidden>起点 <input id="offset" aria-label="音乐起点秒数" type="number" value="0" min="0" max="86400" step="0.001"> 秒</span>
+<button id="listen" type="button" aria-pressed="false">试听片段 ▷</button>
+<audio id="song" preload="metadata" src="rainy-day.m4a"></audio></div>
+<p class="note" id="cue"></p>
+<h4>按清单添加到 MUSE</h4>
+<ul id="upload"></ul>
+<p id="explain" class="note"></p>
+<div class="actions"><button class="primary" id="copy">复制 MUSE 提示词</button><button class="minor" id="save">保存 TXT</button></div>
+<p id="feedback" aria-live="polite"></p>
+</div>
+</div>
+<details id="detail"><summary>查看完整提示词</summary><textarea readonly spellcheck="false" id="prompt" aria-label="完整 MUSE 提示词"></textarea></details>
+<section id="riverRefs"><div class="section row"><h2>江边 · 角色参考图</h2><p>近景用来认人，走路时才是正片的距离。换主角时，上传自己的照片即可。</p></div>
+<div class="grid characters">
+<figure><img src="character-face.png" alt="女生笑弯了眼，穿红色卫衣"><figcaption><div class="row"><strong>01　笑起来的样子</strong><a href="character-face.png" download="character-face.png">保存图片 ↓</a></div><p>低马尾、碎刘海和自然的笑容。正片留出两米左右的距离。</p></figcaption></figure>
+<figure><img src="character-walk.png" alt="她背着包走在左侧，右边有船"><figcaption><div class="row"><strong>02　走在前面半步</strong><a href="character-walk.png" download="character-walk.png">保存图片 ↓</a></div><p>肩膀还朝前，只偏过脸说话。让船先完整地出现在右边。</p></figcaption></figure>
+</div>
+<div class="section row"><h2>镜头参考图</h2><p>以下均为生成的构图示意。13 秒是修改动作，24 秒是续拍设计。</p></div>
+<div class="grid frames">
+<figure><img src="river-empty.png" alt="人物走出画面后只留下白船和栏杆"><figcaption><div class="row"><strong>08″　人走出画面</strong><a href="river-empty.png" download="river-empty.png">保存图片 ↓</a></div><p>留住空镜。她在画外应一声，焦点错落在栏杆上。</p></figcaption></figure>
+<figure><img src="hands-up.png" alt="双手向上举，挡住远处船顶"><figcaption><div class="row"><strong>13″　再挪一步</strong><a href="hands-up.png" download="hands-up.png">保存图片 ↓</a></div><p>身体挡住船舱，掌心朝前，双手补上两侧露出的船顶。</p></figcaption></figure>
+<figure><img src="look-back.png" alt="她在前面回头，低位招手"><figcaption><div class="row"><strong>24″　等你跟上</strong><a href="look-back.png" download="look-back.png">保存图片 ↓</a></div><p>先听见脚步，再找到人。手放到腰边，轻轻向自己招两下。</p></figcaption></figure>
+</div></section>
+<section id="busRefs" hidden>
+<div class="section row"><h2>公交站 · 人物与动作</h2><p>两张图定人物和站位。暗度和失焦节奏仍看上方的江边录像。</p></div>
+<div class="grid characters">
+<figure><img src="bus-person.png" alt="短发女生在绿色站亭旁等车"><figcaption><div class="row"><strong>01　她在等几路车</strong><a href="bus-person.png" download="bus-person.png">保存图片 ↓</a></div><p>开场看左侧的她，留出湿路面和远处的车灯。</p></figcaption></figure>
+<figure><img src="bus-glass.png" alt="她隔着擦过的玻璃笑起来"><figcaption><div class="row"><strong>13″　隔着玻璃笑起来</strong><a href="bus-glass.png" download="bus-glass.png">保存图片 ↓</a></div><p>先对准水珠，晚半拍才找到她的眼睛。</p></figcaption></figure>
+</div></section></main>
+<footer>离线使用 · 点击清单中的文件名保存素材，手动添加到 MUSE，再粘贴完整提示词。页面不会上传文件。附件标签以实际界面为准。对外分享前请确认素材和音乐的使用权限。</footer>
+<script>
+const embedded=document.querySelector("video").getAttribute("src").startsWith("data:");
+const original="请用 @Video1 这段 21 秒无声家用录像作江边场景和摄影参考，生成一条总长 27 秒、16:9 横屏、24 fps、正常速度的真人短片。前 21 秒修正入画距离和挡船动作，最后从同一地点自然续拍 6 秒。全程男友单手握机，第一人称一镜到底，男友不露脸。\n\n【人物与现场】\n同一位成年女生，沿用视频中的脸、笑容、低马尾、碎刘海、暗红连帽衫、白色内搭、黑色双肩包、深色长裤和白鞋。她走在左前方，球形路灯沿步道亮起来，右边银色栏杆外是江水、白船和灰蓝色的城市。晚霞是发灰的杏色，球灯亮心泛白，脸仍留在暗部。她发现男友偷拍自己，男友说拍船，她偏要让他拍不着。两个人只顾着玩。\n\n【摄影质感】\n以 @Video1 的暗度和手感为准。像从旧家用 CCD 里拷出的标清录像。画面整体欠曝约一档，先保住亮背景，脸比背景暗，眼窝和下颌有阴影，笑意还看得见。发丝和深色衣料的细节并在一起。亮灯中心溢白一小圈，阴影偏冷灰，暖色发闷，肤色不发光。亮物进出画面时，曝光迟半拍才小幅回调，白平衡轻轻偏一下再稳住。\n细节只有约 360p 的观感。停稳能认出表情，远字、头发边缘和衣纹始终偏软。暗处有细碎跳动的彩噪，饱和色边缘略渗。快转时亮点拖一下，运动边缘短暂错行、糊成小块，停稳就恢复到原来的低清。焦点先抓近处反光或背景，找人时短暂脱焦再回来。脚步带来轻重不一的上下颠动，落后人物半拍，笑时手腕歪一下，停步后有几秒相对安稳。\n别把人脸提亮或自动居中，不用手机夜景、磨皮锐化、电影浅景深、稳定器滑行、数码推近、匀速抖动、全程糊脸、胶片划痕、VHS 故障条、时间戳、字幕或转场。\n\n【时间线】\n0–4 秒　开机时两个人已经在走。她扶着肩带，身体朝前，侧过脸笑问“你又拍我啊？”他在相机后笑了一下才说“我拍船呢。”说到船，手腕才往右转。\n4–9.3 秒　她看了一眼船，故意让到左边。脸、背包、红袖子先后出画。她从画外说“行，那你拍吧。”他走着走着拍低了，掠过白鞋和地砖，刚要变亮时又抬起来拍船。灯点划出短尾，天空亮了一瞬，曝光才压下来。留两三秒完全看不到她的空镜，焦点短暂停在栏杆上，远处只能读出船的大轮廓。\n9.3–12.5 秒　左侧传来两下快脚步。她从左边侧跨回来，离相机约两米，只偏一点上身，憋着笑问“现在呢？”头顶、双肩、腰和右边的船同时入画。头高约占画面四分之一到三分之一。焦点从船上迟半拍转到眼睛。不要复现参考片里的贴脸特写。\n12.5–14.5 秒　男友刚往右偏，船舱露出来，她也向画面右侧挪一小步，仍站在步道内侧。第 13 秒，身体挡住船舱，双肘打开，双手从胸前抬到脸的两侧，指尖略高过头顶。掌心朝相机，指尖和手肘留在画内，脸从双手中间笑出来。红袖和手掌刚好遮住还露着的白船顶。让人看清这一挡。手向上抬，不向前抓栏杆，也不挥手。\n14.5–18.8 秒　男友再偏一点，船又露出一角。她跟着侧倾，用手补挡，自己先笑弯了腰，手放下，船重新露出来。人留在原地。男友笑得画面歪了一下，衣袖边缘糊开，重新握稳就恢复成低清中景。抬回来时她刚直起身，顺手提了提肩带。\n18.8–21 秒　她侧过脸笑了一下，沿步道走出左边框。男友慢了两步，还举着相机拍船。接到参考片最后一帧，斜栏杆在近处，江面和白船仍在画内。\n21–22.5 秒　同一机位多拍半秒的船。听见左前方脚步渐远，男友才转身去找她。镜头压低，扫过栏杆和路砖，迟半拍抬起来。她离开画面后一直在向前走。\n22.5–25 秒　相机在三四米外找到她的背影，白鞋和路面都进了画面。她放慢一步，肩膀还朝前，回头抿嘴笑一下。一只手在腰边轻轻向自己招两下，催他跟上。动作很小，不加台词。\n25–27 秒　她转回去继续走。男友赶了两步，镜头跟着颠两下，先拍到鞋，再落在她轻晃的马尾和背包上。船只剩右边一角。这次镜头跟着她。还在走，录像就断了。\n\n【同期声】\n参考片是静音的，请生成全程现场声。四句对白用日常普通话，边走边说，男声贴近机身，女生出画后从左边传来。保留鞋底擦地、衣袖摩擦、两个人的笑声。空镜里几拨人交谈着经过，夹一声自行车铃，远处有车流、船机和轻风。近笑使机内收音轻微压低，随即恢复。最后六秒仍是同一处环境，保留一声轻笑和两下加快的脚步。不要旁白、额外台词或对口型。从开机起一直有嘈杂的人声和江风，听不清路人具体的话。";
+const busPrompt="生成一段 18 秒、16:9 横屏、24 fps 的真人旧 DV 录像。男朋友单手拿着家用摄像机，第一人称一镜到底。夏天傍晚，雨刚停，两个人在公交站等车。她叫他看清几路车，他却一直在拍她。\n\n@Video1 是 21 秒的无声摄影样片，只参考其低照度、软边、手持步幅和对焦迟滞。忽略原人物、服装、地点、动作和片长。全程留在公交站。@Image1 定人物和开场位置。女生二十多岁，齐下巴的黑色短发，右边鬓角一枚淡黄色发夹，浅蓝短袖衬衫敞穿，里面是米白 T 恤，右肩背帆布袋。@Image2 定她擦开玻璃后笑起来的瞬间，约第 13 秒出现。两个时刻之间连续实拍，人物和相机自然移动，不做图片推拉或叠化。两张图片只定人和动作，曝光跟随 @Video1，压暗照片里偏亮的脸和衣料。\n\n【摄影质感】\n以 @Video1 的暗度和手感为准。像从旧家用 CCD 里拷出的标清录像。画面整体欠曝约一档，先保住亮背景，脸比背景暗，眼窝和下颌有阴影，笑意还看得见。发丝和深色衣料的细节并在一起。亮灯中心溢白一小圈，阴影偏冷灰，暖色发闷，肤色不发光。亮物进出画面时，曝光迟半拍才小幅回调，白平衡轻轻偏一下再稳住。\n细节只有约 360p 的观感。停稳能认出表情，远字、头发边缘和衣纹始终偏软。暗处有细碎跳动的彩噪，饱和色边缘略渗。快转时亮点拖一下，运动边缘短暂错行、糊成小块，停稳就恢复到原来的低清。焦点先抓近处反光或背景，找人时短暂脱焦再回来。脚步带来轻重不一的上下颠动，落后人物半拍，笑时手腕歪一下，停步后有几秒相对安稳。\n别把人脸提亮或自动居中，不用手机夜景、磨皮锐化、电影浅景深、稳定器滑行、数码推近、匀速抖动、全程糊脸、胶片划痕、VHS 故障条、时间戳、字幕或转场。\n\n【时间线】\n0–3 秒\n开机时就有路人的说话声和湿路面的车声。天还亮，站亭里她的脸已经暗了，短发暗部连成一片，湿路面冷灰，远处路灯芯泛白。她在绿色立柱左边，右手扶着包带，望向湿漉漉的街道。远处两盏车灯亮起来。约第 1 秒，她回头瞥了镜头一眼，随口说“哎，帮我看看几路。”说完就转回去看车。\n\n3–6 秒\n男友往右挪半步，想隔着站亭侧玻璃拍清车头。她从画面左边走出去，绕到玻璃另一侧的人行道上。镜头在雨珠和两团模糊的车灯上停两秒，玻璃上的水珠倒是对得很清楚。车灯进画时曝光慢一拍压暗，听见她在左边画外走了几步。\n\n6–10 秒\n先听见掌心擦过湿玻璃的轻响。她从绿柱旁侧身入画，用左手往画面右边抹出一道横向的清晰水痕，歪头从擦开的地方看他，问“看清没？”她离摄影者约两米，头顶、双肩、腰和帆布袋都留在画里。摄影者一直在站亭内，隔着玻璃拍她。\n\n10–14 秒\n焦点终于从雨珠落到她的眼睛上。男友轻声说“嗯。”她追问“几路？”他停半拍，自己先笑了声，才小声说“……没看。”她这才明白他刚才看清的是谁，忍不住笑出来。左手落下，玻璃上还留着那道水痕。男友也笑，手腕一歪，亮点短暂拖糊，扶稳还看得见她没收住的笑。远处车号始终看不清。\n\n14–18 秒\n公交车进站，轮胎压过积水。她听见刹车声，朝车那边抬了抬下巴，转身往上车的位置走。男友慢半拍才绕过绿柱跟上，镜头掉到湿地砖上，抬起来刚好拍到她走动的背影和晃动的帆布袋。车门刚发出泄气声，第 18 秒就在这个动作中途停机。\n\n【同期声】\n近处是包带摩擦、忍笑和滴水声，旁边有人收伞、低声聊天，远处车流逐渐靠近。女生隔着玻璃时声音稍闷，男友在机身后，不露脸。五句普通话像日常接话，别念出动作说明。不加旁白。人群的低语一直在，轮胎碾水声擦着画面经过，近笑使机内收音暂时压低再恢复。";
+const get=id=>document.getElementById(id);
+let story='river', mode='video';
+const files={};
+['handheld-21s.mp4','hands-up.png','look-back.png','bus-person.png','bus-glass.png','rainy-day.m4a'].forEach(f=>files[f]=f);
+function row(tag,text,file){
+ const li=document.createElement('li');
+ const label=document.createElement('span');label.textContent=tag;li.append(label);
+ const item=document.createElement(file?'a':'b');item.textContent=text;
+ if(file){item.href=files[file];item.download=file;item.title=file;}
+ li.append(item);get('upload').append(li);
+}
+function musicBlock(length,choice='default',start=0){
+ const n=s=>(Math.round(s*1000)/1000).toFixed(3).replace(/\.?0+$/,'');
+ if(choice==='off')return '【声音选择】\n只保留现场声和对白，不加配乐，不加歌声。';
+ const shift=choice==='default'?1.595:start;
+ const src=choice==='default'?'随包的《下雨天》完整原音轨':'使用者自选的原音轨';
+ let t='【配乐从第一帧进入】\n@Audio1 是'+src+'。将源录音第 '+n(shift)+' 秒对齐画面第 0 秒，直接使用这条录音，原速连续播放到源录音第 '+n(shift+length)+' 秒。第一帧就听到'+(choice==='default'?'歌声':'音乐')+'，不淡入。只保留这一层音乐，不重唱、不循环、不换歌，人物不跟唱、不对口型。';
+ t+=length===27?'第 21 秒续拍时音乐经过源录音第 '+n(shift+21)+' 秒，最后 6 秒延续同一段音乐，不降音量、不重启。':'3–6 秒人走出画面时，音乐从脚步和水声里露出来。10–14 秒男生迟疑的半拍里音乐继续，留出听清最后回答和笑声的空间。';
+ return t+'对白和近处的笑比配乐稍靠前，空镜里仍有现场杂声。第 '+length+' 秒画面、音乐和现场声一起直停，不淡出。';
+}
+const song=get('song');
+const duration=()=>story==='bus'?18:27;
+function stop(){
+ song.pause();get('listen').setAttribute('aria-pressed','false');get('listen').textContent='试听片段 ▷';
+}
+song.addEventListener('timeupdate',()=>{if(song.currentTime>=1.595+duration())stop()});
+song.addEventListener('ended',stop);
+get('listen').onclick=async()=>{
+ if(!song.paused){stop();return}
+ try{
+  song.currentTime=1.595;await song.play();
+  if(!song.paused){get('listen').setAttribute('aria-pressed','true');get('listen').textContent='停止试听 ◼'}
+ }catch{stop();get('feedback').textContent='当前浏览器无法试听。点击下方音频文件另存后播放。'}
+};
+function draw(){
+ stop();
+ const isBus=story==='bus', len=duration(), choice=get('music').value;
+ const file=choice==='file', useDefault=choice==='default';
+ get('soundopt').hidden=!file;get('listen').hidden=!useDefault;
+ const shift=Number(get('offset').value);
+ const valid=!file||(get('offset').value!==''&&get('offset').checkValidity()&&shift>=0&&Number.isFinite(shift));
+ const time=s=>(Math.round(s*1000)/1000).toFixed(3).replace(/\.?0+$/,'');
+ get('casting').hidden=isBus;get('riverRefs').hidden=isBus;get('busRefs').hidden=!isBus;
+ get('meta').textContent=len+' SEC　·　16:9　·　24 FPS';
+ document.querySelector('h1').textContent=isBus?'“几路啊？”':'“我拍船呢。”';
+ document.querySelector('.copyline').innerHTML=isBus?'她把玻璃擦得那么干净。<br>他连几路车都没看清。':'她就往右挪了一步，刚好把船挡住。<br>后来镜头再也没去找船。';
+ let text=isBus?busPrompt:original;
+ let note=isBus?'江边片只参考拍法，人物和动作看两张新图。':'保留原片人物，拉开入画距离，抬手挡船，再续六秒。';
+ get('upload').replaceChildren();
+ row('@Video1','江边摄影参考 · 21 秒 ↓','handheld-21s.mp4');
+ if(isBus){
+  row('@Image1','站台人物与位置 ↓','bus-person.png');row('@Image2','擦开玻璃后的笑 ↓','bus-glass.png');
+ }else if(mode==='pose'){
+  row('@Image1','双手挡船 ↓','hands-up.png');row('@Image2','回头等人 ↓','look-back.png');
+  text=text.replace('【人物与现场】','@Image1 指定第 13 秒双手举高挡船的姿势，@Image2 指定第 24 秒回头等人的距离和腰边招手。两张图只约束这两个时刻，不做定格或叠化。\n\n【人物与现场】');
+ }else if(mode==='person'){
+  row('@Image1','你自己的成年主角照片');
+  text=text.replace('同一位成年女生，沿用视频中的脸、笑容、低马尾、碎刘海、暗红连帽衫、白色内搭、黑色双肩包、深色长裤和白鞋。','成年女主角的身份、脸型、发型和穿着严格按 @Image1。@Video1 只参考机位、光线、地点和动作节奏，忽略其中人物的长相与服装。')
+   .replace('她扶着肩带','她正往前走').replace('脸、背包、红袖子','脸、肩膀、衣角').replace('白鞋和地砖','鞋和地砖').replace('红袖和手掌','前臂和手掌').replace('顺手提了提肩带','肩膀还在轻轻抖').replace('白鞋和路面','鞋子和路面').replace('她轻晃的马尾和背包','她走动的背影');
+  note='加一张五官和穿着清楚的主角照。';
+
+ }
+ if(useDefault){
+  row('@Audio1','《下雨天》完整原音轨 ↓','rainy-day.m4a');
+  get('cue').textContent='取原音轨 1.595–'+time(len+1.595)+' 秒，第一帧进歌，结尾直停。';
+ }else if(file){
+  row('@Audio1','你自己的配乐文件');
+  get('cue').textContent=valid?'自备音频至少需要 '+time(shift+len)+' 秒，替代随包音乐。':'请填入有效的起点，精确到 0.001 秒。';
+ }else get('cue').textContent='保留对白、笑声和现场杂声，关闭背景音乐。';
+ text=valid?text+'\n\n'+musicBlock(len,choice,shift):'';
+ get('copy').disabled=get('save').disabled=!valid;
+ get('explain').textContent=note+' 点击文件名保存，需手动上传。';
+ get('prompt').value=text;get('feedback').textContent='';
+}
+document.querySelectorAll('[data-story]').forEach(btn=>btn.addEventListener('click',()=>{
+ story=btn.dataset.story;document.querySelectorAll('[data-story]').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));draw();
+}));
+document.querySelectorAll('[data-mode]').forEach(btn=>btn.addEventListener('click',()=>{
+ mode=btn.dataset.mode;document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));draw();
+}));
+get('music').addEventListener('change',draw);get('offset').addEventListener('input',draw);
+get('copy').onclick=async()=>{
+ const p=get('prompt'); let done=false;
+ try{await navigator.clipboard.writeText(p.value);done=true;}catch{
+  get('detail').open=true;p.focus();p.select();try{done=document.execCommand('copy');}catch{}
+ }
+ get('feedback').textContent=done?'已复制，可粘贴到 MUSE。':'已选中全文，请按 Ctrl+C 或 ⌘C 复制。';
+};
+get('save').onclick=()=>{
+ const a=document.createElement('a'); const url=URL.createObjectURL(new Blob([get('prompt').value],{type:'text/plain;charset=utf-8'}));a.href=url;a.download='MUSE-'+(story==='bus'?'几路啊-18s':'江边那天-27s-'+mode)+'-'+get('music').value+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);
+};
+draw();
+</script></body></html>
